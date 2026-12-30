@@ -17,7 +17,7 @@
         "modulation": "chorus"
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "Ready to go",
@@ -75,7 +75,7 @@
         "notes": "volume swells"
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "Nah neh nah",
@@ -96,7 +96,7 @@
         ]
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "Let's have a party",
@@ -138,7 +138,7 @@
         "notes": "medium delay"
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "Bad guy",
@@ -187,7 +187,7 @@
         "notes": "no delay most of the song; wide sweep for solo"
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "No one knows",
@@ -253,7 +253,7 @@
         ]
       }
     },
-    "status": "study"
+    "status": "rotating"
   },
   {
     "song": "Liberty song",
@@ -411,7 +411,7 @@
         ]
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "Piece of my heart",
@@ -473,7 +473,7 @@
         "modulation": "Thru space"
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "Lifestyles of the rich and the famous",
@@ -744,7 +744,7 @@
         "modulation": "bucket-brigade"
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "Daddy Cool",
@@ -812,7 +812,7 @@
         ]
       }
     },
-    "status": "rotating"
+    "status": "out"
   },
   {
     "song": "Eerste sneeuw",
@@ -1007,18 +1007,6 @@
     "status": "out"
   },
   {
-    "song": "Is it",
-    "artist": "Triggerfinger",
-    "instruments": [],
-    "decade": 0,
-    "keys": [
-      "e-minor"
-    ],
-    "bpm": 115,
-    "personal": {},
-    "status": "out"
-  },
-  {
     "song": "Royals",
     "artist": "Lorde",
     "instruments": [],
@@ -1076,7 +1064,7 @@
         ]
       }
     },
-    "status": "study"
+    "status": "rotating"
   },
   {
     "song": "Welcome to the black parade",
@@ -1156,6 +1144,76 @@
         ],
         "modulation": "wet room",
         "notes": "medium delay"
+      }
+    },
+    "status": "rotating"
+  },
+  {
+    "song": "Does your mother know",
+    "artist": "ABBA",
+    "instruments": [],
+    "decade": 70,
+    "keys": [
+      "g-major"
+    ],
+    "bpm": 136,
+    "personal": {
+      "max": {
+        "pick-up": "bridge",
+        "dirt": [
+          "blues"
+        ]
+      }
+    },
+    "status": "rotating"
+  },
+  {
+    "song": "Way to your heart",
+    "artist": "Soulsister",
+    "instruments": ["kazoo"],
+    "decade": 80,
+    "keys": [
+      "b-flat-major"
+    ],
+    "bpm": 99,
+    "personal": {
+      "max": {
+        "pick-up": "both",
+        "dirt": ["clean"]
+      }
+    },
+    "status": "rotating"
+  },
+  {
+    "song": "Let's twist again",
+    "artist": "Chubby Checker",
+    "instruments": [],
+    "decade": 60,
+    "keys": [
+      "b-flat-major"
+    ],
+    "bpm": 168,
+    "personal": {
+      "max": {
+        "pick-up": "bridge",
+        "dirt": ["clean"]
+      }
+    },
+    "status": "study"
+  },
+  {
+    "song": "All night long",
+    "artist": "Lionel Richie",
+    "instruments": [],
+    "decade": 80,
+    "keys": [
+      "d-flat-major"
+    ],
+    "bpm": 109,
+    "personal": {
+      "max": {
+        "pick-up": "both",
+        "dirt": ["clean"]
       }
     },
     "status": "study"
